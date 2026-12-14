@@ -1,0 +1,26 @@
+{
+  "name": "monch-prepare-public-repo",
+  "owner": {
+    "name": "Aliaksandr Simonchyk",
+    "url": "https://github.com/asimonchyk"
+  },
+  "metadata": {
+    "description": "Prepare Public Repo: get a repository or Claude Code plugin ready for public release."
+  },
+  "plugins": [
+    {
+      "name": "monch-prepare-public-repo",
+      "source": "./",
+      "description": "Prepare a repository for public release on GitHub and, for Claude Code plugins, for a plugin marketplace and the Claude plugin directory: manifests, README, LICENSE, policy files, changelog, CI validation, issue templates, tests and a private-data scan.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Aliaksandr Simonchyk",
+        "url": "https://github.com/asimonchyk"
+      },
+      "homepage": "https://github.com/asimonchyk/monch-prepare-public-repo",
+      "license": "MIT",
+      "keywords": ["open-source", "release", "github", "plugin", "marketplace", "publishing", "license", "ci"],
+      "category": "development"
+    }
+  ]
+}

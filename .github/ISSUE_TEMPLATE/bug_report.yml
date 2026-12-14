@@ -1,0 +1,29 @@
+name: Bug report
+description: Something went wrong, or the result was not what you expected.
+labels: [bug]
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did
+      description: The prompt you gave Claude and the kind of repository (plugin, skill, app, library). Remove anything private.
+    validations:
+      required: true
+  - type: textarea
+    id: got
+    attributes:
+      label: What happened
+      description: The files Claude created or changed, wrong content, or a step it skipped or got wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versions
+      placeholder: "monch-prepare-public-repo 1.0.0, Claude Code 2.x, OS"

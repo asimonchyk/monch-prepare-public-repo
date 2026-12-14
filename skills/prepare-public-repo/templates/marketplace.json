@@ -1,0 +1,26 @@
+{
+  "name": "{{REPO}}",
+  "owner": {
+    "name": "{{AUTHOR}}",
+    "url": "{{AUTHOR_URL}}"
+  },
+  "metadata": {
+    "description": "{{DISPLAY_NAME}}: <one-line summary>."
+  },
+  "plugins": [
+    {
+      "name": "<plugin.json name>",
+      "source": "./",
+      "description": "<same as plugin.json description>",
+      "version": "{{VERSION}}",
+      "author": {
+        "name": "{{AUTHOR}}",
+        "url": "{{AUTHOR_URL}}"
+      },
+      "homepage": "{{REPO_URL}}",
+      "license": "{{LICENSE}}",
+      "keywords": ["<same as plugin.json keywords>"],
+      "category": "development"
+    }
+  ]
+}

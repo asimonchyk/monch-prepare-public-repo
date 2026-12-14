@@ -1,0 +1,30 @@
+# Adapt the fields to the project: ask for what a maintainer needs to reproduce the problem.
+name: Bug report
+description: Something went wrong, or the result was not what you expected.
+labels: [bug]
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did
+      description: The command, prompt, input or file that triggered the problem. Remove anything private.
+    validations:
+      required: true
+  - type: textarea
+    id: got
+    attributes:
+      label: What happened
+      description: The output, error message, or what Claude did.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versions
+      placeholder: "{{REPO}} {{VERSION}}, Claude Code 2.x, OS"
